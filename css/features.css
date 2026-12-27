@@ -1,0 +1,10 @@
+.section-title {
+  font-weight: 500;
+  font-size: 20px;
+}
+.section-text {
+  color: #434455;
+}
+.features-list {
+  list-style: none;
+}

@@ -1,0 +1,28 @@
+.team {
+  background-color: #e7e9fc;
+}
+.section-title-team {
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.11111;
+  text-align: center;
+  color: #2e2f42;
+}
+.team-member {
+  list-style: none;
+  background-color: #ffffff;
+}
+
+.team-info {
+  margin: 0 0 8px;
+  font-weight: 500;
+  text-align: center;
+  color: #2e2f42;
+}
+.team-position {
+  text-align: center;
+  color: #434455;
+}
+.team-list {
+  list-style: none;
+}

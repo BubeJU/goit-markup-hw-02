@@ -1,0 +1,27 @@
+.hero {
+  background-color: #2e2f42;
+  padding: 100px 0;
+  width: 1440px;
+  height:;
+}
+.description {
+  font-size: 36px;
+  line-height: 1.17;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: #ffffff;
+  margin-bottom: 20px;
+  text-align: center;
+}
+.order-button {
+  border-radius: 4px;
+  padding: 16px 32px;
+  color: #ffffff;
+  font-weight: 500;
+  background-color: #4d5ae5;
+  border: none;
+  padding: 10px 20px;
+  width: 169px;
+  height: 56px;
+  cursor: pointer;
+}

@@ -1,0 +1,17 @@
+.footer {
+  background-color: #2e2f42;
+  padding: 100px 0;
+  text-align: left;
+}
+.footer-logo {
+  color: #f4f4fd;
+  text-decoration: none;
+  padding: 100px 0;
+  line-height: 1.5;
+}
+.logo-accent {
+  color: #4d5ae5;
+}
+.footer-text {
+  color: #f4f4fd;
+}
