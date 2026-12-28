@@ -11,9 +11,6 @@
 .logo-accent {
   color: #4d5ae5;
 }
-.nav-menu {
-  display: flex;
-}
 
 .nav-list {
   list-style: none;
@@ -26,7 +23,6 @@
   letter-spacing: 0.02em;
   color: #2e2f42;
   text-decoration: none;
-  position: relative;
   font-style: normal;
 }
 .nav-link:hover,
